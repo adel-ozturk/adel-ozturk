@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 190" fill="none">
+  <rect width="960" height="190" rx="12" fill="#F8F9FA"/>
+  <rect x="0.75" y="0.75" width="958.5" height="188.5" rx="11.25" stroke="#DCE2E8" stroke-width="1.5"/>
+
+  <defs>
+    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E7ECF0" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="188" rx="11" fill="url(#grid-light)"/>
+
+  <!-- Primary Heading -->
+  <text x="44" y="68" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="30" font-weight="700" fill="#101720" letter-spacing="-0.6">Adel Öztürk</text>
+  <text x="44" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="500" fill="#0F6E7A">B.Sc. Computer Engineering · RWTH Aachen University</text>
+
+  <line x1="44" y1="118" x2="916" y2="118" stroke="#DCE2E8" stroke-width="1"/>
+
+  <text x="44" y="148" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14.5" fill="#425264">C++ systems programming, Python &amp; PowerShell automation, workflow architecture, local LLM execution.</text>
+</svg>
