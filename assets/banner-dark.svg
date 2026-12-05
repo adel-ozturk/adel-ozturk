@@ -9,7 +9,6 @@
   </defs>
   <rect x="1" y="1" width="958" height="188" rx="11" fill="url(#grid-dark)"/>
 
-  <!-- Primary Heading -->
   <text x="44" y="68" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="30" font-weight="700" fill="#EEF2F6" letter-spacing="-0.6">Adel Öztürk</text>
   <text x="44" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="500" fill="#38B2C4">B.Sc. Computer Engineering · RWTH Aachen University</text>
 

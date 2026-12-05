@@ -6,7 +6,7 @@
 
 <br>
 
-B.Sc. Computer Engineering student at RWTH Aachen University. Focus areas include C++ systems programming, Python and PowerShell automation, workflow architecture, and local LLM execution.
+Computer Engineering undergraduate at RWTH Aachen University. I work on C++ systems code, Python and PowerShell automation, multi-step workflows, and local LLM setups.
 
 Portfolio: [adel-ozturk.github.io](https://adel-ozturk.github.io) · LinkedIn: [linkedin.com/in/adel-oeztuerk](https://www.linkedin.com/in/adel-oeztuerk/)
 
@@ -23,11 +23,11 @@ Portfolio: [adel-ozturk.github.io](https://adel-ozturk.github.io) · LinkedIn: [
 
 | Project | Summary | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| HM4mint 3b: Linear Algebra PWA | Offline-capable Progressive Web App for the HM4mint.nrw course featuring HTML5 Canvas visualizers (2x2 matrices, eigenvalues, complex roots, Gram-Schmidt) and optional GitHub Gist synchronization. | `JavaScript` `HTML` `CSS` | [Repo](https://github.com/adel-ozturk/hm4mint-3b) · [Live](https://adel-ozturk.github.io/hm4mint-3b/) |
+| HM4mint 3b: Linear Algebra PWA | Offline-capable Progressive Web App for the HM4mint.nrw course with HTML5 Canvas visualizers (2x2 matrices, eigenvalues, complex roots, Gram-Schmidt) and optional GitHub Gist synchronization. | `JavaScript` `HTML` `CSS` | [Repo](https://github.com/adel-ozturk/hm4mint-3b) · [Live](https://adel-ozturk.github.io/hm4mint-3b/) |
 
 ### Further experience (no public code)
 
-- **C++ object-oriented simulation:** university software project on class hierarchies, memory management, and smart pointers (`C++`, `STL`, `g++`, `GDB`).
-- **Booking & invoicing automation:** multi-branch workflow connecting TIMIFY, Stripe, PayPal, Zapier, Claude MCP, Google Workspace, and SMTP, documented with Mermaid diagrams.
-- **Automation utilities:** PowerShell batch extraction of `.eml` attachments; Python scripts for web scraping, data processing, and mail merge.
-- **Local LLMs:** local inference and coding-agent setups on GPU and NPU hardware (`Ollama`, `OpenVINO GenAI`).
+- University C++ object-oriented simulation covering class hierarchies, memory management, and smart pointers (`C++`, `STL`, `g++`, `GDB`).
+- Multi-branch booking and invoicing workflow connecting TIMIFY, Stripe, PayPal, Zapier, Claude MCP, Google Workspace, and SMTP, documented with Mermaid diagrams.
+- PowerShell script for batch-extracting and renaming JPEG attachments from `.eml` files, plus Python scripts for web scraping, data processing, and mail merge.
+- Local LLM inference and coding-agent setups running on GPU and NPU hardware (`Ollama`, `OpenVINO GenAI`).
