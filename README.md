@@ -6,7 +6,7 @@
 
 <br>
 
-Computer Engineering undergraduate at RWTH Aachen University. I work on C++ systems code, Python and PowerShell automation, multi-step workflows, and local LLM setups.
+Computer Engineering undergraduate at RWTH Aachen University. I work on C++ systems code, Python and PowerShell automation, multi-step workflows, and local AI setups.
 
 Portfolio: [adel-ozturk.github.io](https://adel-ozturk.github.io) · LinkedIn: [linkedin.com/in/adel-oeztuerk](https://www.linkedin.com/in/adel-oeztuerk/)
 
@@ -14,20 +14,22 @@ Portfolio: [adel-ozturk.github.io](https://adel-ozturk.github.io) · LinkedIn: [
 
 | Area | Tools |
 | :--- | :--- |
-| Systems & Core | `C++` (Modern C++, OOP, Smart Pointers, Memory Management, STL, Boost), `C` |
-| Scripting & Automation | `Python`, `PowerShell` |
+| Systems & Core | `C++` (Modern C++20, OOP, RAII, Smart Pointers, STL), `C` |
+| Scripting & Automation | `Python`, `PowerShell`, `Pytest`, `Ruff` |
 | Web & Scientific Computing | `JavaScript`, `HTML`, `CSS`, `MATLAB`, `LaTeX`, `Mermaid` |
-| Tooling, APIs & Local AI | `Git`, `MinGW (g++)`, `GDB`, `Webhooks`, `Zapier`, `Claude MCP`, `Stripe`, `PayPal`, `SMTP`, `Ollama`, `OpenVINO GenAI` |
+| Infra, APIs & Local AI | `Docker`, `Git`, `GitHub Actions`, `MinGW (g++)`, `GDB`, `Caddy`, `Webhooks`, `Zapier`, `MCP`, `Stripe`, `SMTP`, `Ollama`, `llama.cpp` |
 
 ### Projects
 
-| Project | Summary | Stack | Links |
+| Project | Summary | Stack | Link |
 | :--- | :--- | :--- | :--- |
-| HM4mint 3b: Linear Algebra PWA | Offline-capable Progressive Web App for the HM4mint.nrw course with HTML5 Canvas visualizers (2x2 matrices, eigenvalues, complex roots, Gram-Schmidt) and optional GitHub Gist synchronization. | `JavaScript` `HTML` `CSS` | [Repo](https://github.com/adel-ozturk/hm4mint-3b) · [Live](https://adel-ozturk.github.io/hm4mint-3b/) |
+| Local AI Workstation | Local-first multimodal AI stack on Windows 11 (RTX 4070 SUPER 12 GB) with Python VRAM arbitration across Ollama, `llama-server`, and ComfyUI, 8 Docker containers behind Caddy, firewall hardening, and `ruff`/`pytest` CI. | `Python` `Docker` `PowerShell` `Ollama` `MCP` | [Repo](https://github.com/adel-ozturk/local-ai-workstation) |
+| Mobile AI Workstation | Local AI coding-agent (Ollama Vulkan + OpenCode) and offline Whisper setup on an Intel Core Ultra 7 258V / Arc 140V laptop, with 24 GB VRAM override notes and measured multi-file coding benchmarks. | `PowerShell` `Ollama` `Vulkan` `Whisper` | [Repo](https://github.com/adel-ozturk/mobile-ai-workstation) |
+| Learning-CPP | C and Modern C++20 exercises covering OOP, Rule of Three, RAII, custom `new`/`delete` tracking, smart pointers, and multi-file builds, compiled in CI with `-Wall -Wextra -Wpedantic -Werror`. | `C++20` `C11` `g++` `GitHub Actions` | [Repo](https://github.com/adel-ozturk/Learning-CPP) |
 
 ### Further experience (no public code)
 
-- University C++ object-oriented simulation covering class hierarchies, memory management, and smart pointers (`C++`, `STL`, `g++`, `GDB`).
-- Multi-branch booking and invoicing workflow connecting TIMIFY, Stripe, PayPal, Zapier, Claude MCP, Google Workspace, and SMTP, documented with Mermaid diagrams.
-- PowerShell script for batch-extracting and renaming JPEG attachments from `.eml` files, plus Python scripts for web scraping, data processing, and mail merge.
-- Local LLM inference and coding-agent setups running on GPU and NPU hardware (`Ollama`, `OpenVINO GenAI`).
+- Working-student process automation (since Q1 2026): Windows Forms + PowerShell desktop tool wrapping `NAPS2-CLI` to auto-name and file multi-page PDF scans with preview, validation, and overwrite protection.
+- Multi-branch booking, deposit, refund, and no-show invoicing workflow connecting TIMIFY, Stripe, Zapier, Claude MCP, Google Workspace, and SMTP, documented with Mermaid diagrams.
+- Python (`python-docx`, regex, CSV, XML/XPath) document generator that parses unstructured Word text and populates personalized forms with a dry-run mode.
+- University C++ object-oriented traffic simulation covering class hierarchies, memory management, and smart pointers (`C++`, `STL`, `g++`, `GDB`).
